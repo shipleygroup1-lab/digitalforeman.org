@@ -19,7 +19,18 @@
 <meta property="og:description" content="Free website. $59/month to keep it running, locked for 12 months. Built by a contractor.">
 <meta property="og:url" content="https://digitalforeman.org/">
 <meta property="og:image" content="https://digitalforeman.org/images/df-logo-cutout.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Digital Foreman","url":"https://digitalforeman.org/","email":"info@digitalforeman.org","logo":"https://digitalforeman.org/images/df-logo-cutout.png","address":{"@type":"PostalAddress","addressLocality":"Myrtle Beach","addressRegion":"SC","addressCountry":"US"},"areaServed":"US","description":"Websites and back-office systems for contractors and local service businesses."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://digitalforeman.org/#org","name":"Digital Foreman","url":"https://digitalforeman.org/","telephone":"+1-843-274-2359","email":"info@digitalforeman.org","logo":"https://digitalforeman.org/images/df-logo-cutout.png","image":"https://digitalforeman.org/images/df-logo-cutout.png","slogan":"Built by a working contractor","address":{"@type":"PostalAddress","addressLocality":"Myrtle Beach","addressRegion":"SC","addressCountry":"US"},"areaServed":[{"@type":"Place","name":"Myrtle Beach, SC"},{"@type":"Place","name":"Conway, SC"},{"@type":"Place","name":"Grand Strand, SC"},{"@type":"Country","name":"United States"}],"founder":{"@type":"Person","name":"Tom Shipley","jobTitle":"Founder","url":"https://digitalforeman.org/about.html"},"parentOrganization":{"@type":"Organization","name":"Simply Crafted Construction LLC","url":"https://simplycraftedconstruction.com/"},"description":"Websites for contractors, built by a working Myrtle Beach, SC contractor. Free website build, then $59/month."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Why is the website free?","acceptedAnswer":{"@type":"Answer","text":"We're filling 50 founding spots. The build, a $532 value, is free when you sign up for the $59/month plan. That plan covers hosting, the secure padlock, 24/7 monitoring and your changes. The monthly plan is how we get paid."}},
+{"@type":"Question","name":"What's the catch?","acceptedAnswer":{"@type":"Answer","text":"The $59 a month is how we make money, and the price is locked for 12 months. You see your site before you pay a dime. If you don't like the preview, you owe nothing."}},
+{"@type":"Question","name":"Can I cancel? What happens if I do?","acceptedAnswer":{"@type":"Answer","text":"No contracts. Cancel anytime. You keep your domain, since it's already in your name, and we send you your website files. The lead text alerts and form hookups we run for you stop when you cancel."}},
+{"@type":"Question","name":"Do I own my domain and my website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your domain is registered in your name from day one. If you cancel, you keep your domain and we hand over your website files."}},
+{"@type":"Question","name":"What do I need to send you?","acceptedAnswer":{"@type":"Answer","text":"Photos of your best jobs, your logo if you have one, the services you offer, the towns you work in and your license number if your trade has one. Text or email it. That's all we need to start."}},
+{"@type":"Question","name":"How fast will my site be live?","acceptedAnswer":{"@type":"Answer","text":"About 7 days after we get your photos and info."}},
+{"@type":"Question","name":"What do the add-ons cost?","acceptedAnswer":{"@type":"Answer","text":"Add-ons are optional. Facebook and Instagram ads management is $199 to set up, then $249 a month, and you pay the ad spend directly. DripJobs CRM setup is $497, with optional ongoing help at $97 a month. Ask us about missed-call text-back on a call."}},
+{"@type":"Question","name":"Do you need my passwords?","acceptedAnswer":{"@type":"Answer","text":"No. We don't need your passwords to build or run your site. You send photos and info, and we handle the rest."}},
+{"@type":"Question","name":"Are you the same company as other businesses called Digital Foreman?","acceptedAnswer":{"@type":"Answer","text":"No. Digital Foreman at digitalforeman.org is a Myrtle Beach, SC company started by contractor Tom Shipley. We are not affiliated with other businesses using similar names."}}
+]}</script>
 <style>html,body{margin:0;overflow-x:clip}.ticker{max-width:100vw}[hidden]{display:none!important}img{max-width:100%}</style>
 
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -194,12 +205,66 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
 @media (max-width:560px){.navr .cta-pill{display:none}}
 @media (prefers-reduced-motion:reduce){.seg .pill,.burger i,.burger::before,.burger::after{transition:none}}
 @media (max-width:520px){.steps{grid-template-columns:1fr}.step,.step+.step{padding:1.5rem 0;border-right:0;border-bottom:1px solid var(--rule)}}
+
+/* added 12-4: brand bar, call button, terms, compare, examples, trades, FAQ, footer */
+.brandbar{margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));background:var(--bone);color:#DCEBFA;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase}
+.brandbar .wrap{display:flex;justify-content:space-between;gap:.3rem 1.5rem;flex-wrap:wrap;padding:.55rem max(16px,env(safe-area-inset-left,0px))}
+.brandbar a{color:#FFFFFF;text-decoration:none;font-weight:500}
+.call-pill{display:inline-flex;align-items:center;gap:.45rem;padding:.8rem 1.1rem;border-radius:999px;border:1px solid var(--rule);background:var(--slab);color:var(--bone);text-decoration:none;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;white-space:nowrap}
+.call-pill:hover{border-color:var(--bone)}
+.call-pill svg{width:15px;height:15px}
+.terms{margin:0;padding:.9rem 1rem;border-left:3px solid var(--hivis);background:var(--carbon);color:var(--bone);font-weight:600;font-size:.98rem}
+.promise{margin:0;font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.3;color:var(--bone)}
+.compare{width:100%;border-collapse:collapse;border-top:1px solid var(--bone);font-size:1rem}
+.compare th,.compare td{text-align:left;padding:1.1rem .75rem 1.1rem 0;border-bottom:1px solid var(--rule);vertical-align:baseline}
+.compare th{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dust);font-weight:500}
+.compare td b{font-family:var(--display);font-size:clamp(1.2rem,2.4vw,1.7rem);letter-spacing:-.02em}
+.compare tr.us td{color:var(--bone)}
+.compare tr.us td b{color:var(--hivis)}
+.compare td{color:#4A5B76}
+.srcnote{font-size:.85rem;color:var(--dust);margin:1rem 0 0;max-width:70ch}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.excard{display:flex;flex-direction:column;gap:.6rem;background:var(--slab);border:1px solid var(--rule);padding:clamp(1.25rem,2.5vw,2rem);text-decoration:none;color:var(--bone);transition:border-color .3s}
+.excard:hover{border-color:var(--hivis)}
+.excard h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(1.3rem,2.4vw,1.7rem);letter-spacing:-.02em;margin:0;line-height:1.05}
+.excard p{margin:0;color:#4A5B76}
+.excard .go{margin-top:auto;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--hivis)}
+.trow{text-decoration:none;color:inherit}
+.faq details{border-bottom:1px solid var(--rule);padding:1.2rem 0}
+.faq details:first-child{border-top:1px solid var(--bone)}
+.faq summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:clamp(1.1rem,2.2vw,1.5rem);letter-spacing:-.01em;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--hivis);font-family:var(--mono)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.75rem 0 0;color:#33476A;max-width:68ch}
+.second{margin:.9rem 0 0;font-size:.95rem;color:var(--dust)}
+.second a{color:var(--bone);font-weight:600}
+footer.site-foot{display:block;padding-block:3rem 2.5rem}
+.fcols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.fcols a{text-decoration:none}
+.fcols a:hover{text-decoration:underline}
+.fcols ul{list-style:none;margin:.75rem 0 0;padding:0;display:grid;gap:.4rem;font-size:.95rem}
+.fbrand{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.1rem;margin:0 0 .5rem}
+.fbrand span{color:var(--hivis)}
+.fline{margin:0 0 .75rem;color:#33476A;font-size:.95rem}
+.fcall{font-family:var(--display);font-weight:800;font-size:1.4rem;color:var(--hivis)}
+.fnote{font-size:.85rem;color:var(--dust);margin:.75rem 0 0;max-width:80ch}
+@media (max-width:900px){.cards3,.fcols{grid-template-columns:1fr}.compare th:nth-child(3),.compare td:nth-child(3){display:none}}
+@media (max-width:420px){.call-pill span{display:none}.call-pill{padding:.8rem}}
+/* mobile fix: long words in big headings were getting cut off on phones */
+.chead>*,.hgrid>*,.about>*,.cards3>*{min-width:0}
+@media (max-width:420px){.brand{font-size:.95rem}.mark{width:40px;height:28px}}
+.chead h2,.final h2,.excard h3{overflow-wrap:break-word;hyphens:auto}
+@media (max-width:560px){.brandbar{font-size:.58rem;letter-spacing:.05em}}
+@media (max-width:520px){.hero h1{font-size:clamp(1.9rem,9.5vw,3.5rem)}.chead h2{font-size:clamp(1.35rem,6.6vw,2.2rem)}.final h2{font-size:clamp(1.8rem,9vw,3.5rem)}.excard h3{font-size:1.05rem}}
 </style>
 </head>
 <body>
 
 
 <div id="cur" aria-hidden="true"></div>
+
+<div class="brandbar"><div class="wrap"><span>Digital Foreman · digitalforeman.org · Myrtle Beach, SC · Built by a working contractor</span><a href="tel:+18432742359">Call or text (843) 274-2359</a></div></div>
 
 <nav>
   <div class="wrap">
@@ -209,25 +274,32 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
         <span class="pill" aria-hidden="true"></span>
         <a href="#scope" data-sec="scope"><span class="dot"></span>What you get</a>
         <a href="#pricing" data-sec="pricing"><span class="dot"></span>The offer</a>
-        <a href="#process" data-sec="process"><span class="dot"></span>How it works</a>
+        <a href="#trades" data-sec="trades"><span class="dot"></span>Trades</a>
+        <a href="#faq" data-sec="faq"><span class="dot"></span>FAQ</a>
       </div>
-      <a class="cta-pill" href="#book" data-magnetic>Claim my free site <i data-lucide="arrow-down-right"></i></a>
+      <a class="call-pill" href="tel:+18432742359" aria-label="Call or text (843) 274-2359"><i data-lucide="phone"></i><span>(843) 274-2359</span></a>
+      <a class="cta-pill" href="#book" data-magnetic>Claim my free website <i data-lucide="arrow-down-right"></i></a>
       <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mpanel"><span class="burger"><i></i></span>Menu</button>
     </div>
   </div>
   <div class="mpanel" id="mpanel" hidden>
     <a href="#scope">What you get <span>Your website</span></a>
     <a href="#pricing">The offer <span>Free + $59/mo</span></a>
-    <a href="#process">How it works <span>4 steps</span></a>
+    <a href="#examples">Examples <span>Real sites</span></a>
+    <a href="#trades">Who we build for <span>By trade</span></a>
+    <a href="#faq">FAQ <span>Questions</span></a>
+    <a href="/about.html">About Tom <span>Founder</span></a>
     <a href="/blog/">Blog <span>Articles</span></a>
-    <a class="go" href="#book">Claim my free site <span>Free</span></a>
+    <a href="tel:+18432742359">Call or text <span>(843) 274-2359</span></a>
+    <a class="go" href="#book">Claim my free website <span>Free</span></a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <div class="meta">
-      <span class="mono hv">Built by a contractor</span>
+      <span class="mono hv">Built by a working contractor</span>
+      <span class="mono dust">digitalforeman.org</span>
       <span class="mono dust">Myrtle Beach, SC</span>
       <span class="mono dust">Serving contractors anywhere in the U.S.</span>
     </div>
@@ -241,8 +313,9 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
         <p class="lede">We build your contracting business a website for free. Then it's $59 a month to keep it running, locked in for 12 months. We host it, keep it secure and make your changes, so your phone rings and you stay on the job.</p>
         <div class="ctas">
           <a class="btn" href="#book" data-magnetic>Claim my free website <i data-lucide="arrow-down-right"></i></a>
-          <a class="btn ghost" href="#pricing" data-magnetic>How the offer works</a>
+          <a class="btn ghost" href="/book" data-magnetic>Book a free call</a>
         </div>
+        <p class="second">Or call or text Tom: <a href="tel:+18432742359">(843) 274-2359</a></p>
       </div>
       <figure class="logo-panel" data-tilt role="img" aria-label="Digital Foreman logo: a hard hat drawn as a website grid with a rising arrow"></figure>
     </div>
@@ -285,13 +358,15 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
         <h3>Free website</h3>
         <div class="price"><b>$0</b><span class="mono">to build</span><s>$532</s></div>
         <div class="price"><b>$59</b><span class="mono">/month, locked for 12 months</span></div>
+        <p class="terms">No contracts. Cancel anytime. Your domain is registered in your name from day one. If you cancel, you keep your domain and we hand over your website files.</p>
         <ul>
           <li>Your website, built from your real job photos</li>
           <li>Tap-to-call and a Book Now button on every page</li>
           <li>Hosting, secure padlock and 24/7 monitoring</li>
           <li>Your changes made for you. Text or email it and it gets done</li>
-          <li>Live in 7 days after you send your logins, or your first month is free</li>
+          <li>Live in about 7 days after we get your photos and info. No passwords needed from you</li>
         </ul>
+        <p class="promise">See your site before you pay a dime. If you don't like the preview, you owe nothing.</p>
         <div class="ctas" style="margin-top:.5rem"><a class="btn" href="#book" data-magnetic>Claim my free website <i data-lucide="arrow-down-right"></i></a></div>
       </article>
       <article class="tier reveal">
@@ -299,13 +374,79 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
         <h3 style="font-size:clamp(1.4rem,2.6vw,2rem)">Grow into more, one step at a time</h3>
         <p style="margin:0;color:#4A5B76">Start with the website. When you want more, we'll set it up for you:</p>
         <ul>
-          <li>Missed-call text-back</li>
-          <li>A CRM with automatic follow-up after every estimate</li>
-          <li>Leads from Facebook and Instagram ads</li>
+          <li>Facebook and Instagram ads, managed for you: $199 setup, then $249/month. You pay the ad spend directly.</li>
+          <li>DripJobs CRM with automatic follow-up after every estimate: $497 setup, plus optional ongoing help at $97/month.</li>
+          <li>Missed-call text-back. Ask us on a call.<!-- TODO Tom: add the missed-call text-back price here and in the FAQ once it's set. --></li>
         </ul>
         <div class="foot mono dust">No pressure. Your website comes first.</div>
       </article>
     </div>
+  </section>
+
+  <section class="chapter" id="compare" style="padding-top:0">
+    <div class="chead reveal">
+      <span class="mono dust">Compare</span>
+      <div><h2>What a contractor website usually costs.</h2>
+      <p>These are prices typical contractor web agencies publish on their own websites. Ours is at the top.</p></div>
+    </div>
+    <div class="reveal" style="overflow-x:auto">
+      <table class="compare">
+        <thead><tr><th scope="col">Who</th><th scope="col">Price</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr class="us"><td>Digital Foreman</td><td><b>$0 build + $59/mo</b></td><td>Founding price, 50 spots. No contracts.</td></tr>
+          <tr><td>Contractor web services, monthly plans</td><td><b>$249/mo and up</b></td><td>Common starting price for a contractor site with hosting</td></tr>
+          <tr><td>Premium contractor agencies</td><td><b>$1,000 to $2,000/mo</b></td><td>For the website alone, on a 12-month term, sold with other services</td></tr>
+          <tr><td>Custom agency builds</td><td><b>$5,000 and up</b></td><td>Up front, before any monthly fees</td></tr>
+        </tbody>
+      </table>
+      <p class="srcnote">Figures come from pricing published on contractor web agency websites, checked December 2026. Other agencies may include services we don't, like ongoing SEO work.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="examples" style="padding-top:0">
+    <div class="chead reveal">
+      <span class="mono dust">See real examples</span>
+      <div><h2>Real contractor sites. Real jobs.</h2>
+      <p>The first two belong to Tom's own contracting companies in Myrtle Beach. The third is a showcase demo. Client sites get added here as they go live.</p></div>
+    </div>
+    <div class="cards3">
+      <a class="excard reveal" href="https://simplyenclosuresmb.com/" target="_blank" rel="noopener">
+        <span class="mono dust">Screen rooms · Myrtle Beach</span>
+        <h3>Simply Enclosures</h3>
+        <p>Customers design their own screened porch with an online porch builder. The design comes in as a lead.</p>
+        <span class="go">Visit simplyenclosuresmb.com →</span>
+      </a>
+      <a class="excard reveal" href="https://simplycraftedconstruction.com/" target="_blank" rel="noopener">
+        <span class="mono dust">Remodeling · Grand Strand</span>
+        <h3>Simply Crafted Construction</h3>
+        <p>Quote requests, booking, follow-up after every estimate and a review request after every finished job.</p>
+        <span class="go">Visit simplycraftedconstruction.com →</span>
+      </a>
+      <a class="excard reveal" href="/demo/simply-enclosures/">
+        <span class="mono dust">Showcase demo</span>
+        <h3>Screen room demo</h3>
+        <p>A showcase version of a screen room site. Scroll down the page and watch the porch get built.</p>
+        <span class="go">Open the demo →</span>
+      </a>
+    </div>
+    <!-- TODO Tom: add client sites here as they go live (only with the client's OK). -->
+  </section>
+
+  <section class="chapter" id="trades" style="padding-top:0">
+    <div class="chead reveal">
+      <span class="mono dust">Who we build for</span>
+      <div><h2>Websites built for your trade.</h2>
+      <p>A roofer's customer asks different questions than a painter's. Each site is written for the work you do and the towns you work in.</p></div>
+    </div>
+    <div class="scope">
+      <a class="srow trow reveal" href="/websites-for-roofers.html"><span class="mono dust">Roofing</span><h3>Websites for roofers</h3><p>Storm damage, replacements and repairs, with tap-to-call for the homeowner standing in a wet living room.</p></a>
+      <a class="srow trow reveal" href="/websites-for-remodelers.html"><span class="mono dust">Remodeling</span><h3>Websites for remodelers</h3><p>Kitchens, baths, additions and general contracting, with before-and-after photos that sell the next job.</p></a>
+      <a class="srow trow reveal" href="/websites-for-screen-enclosure-and-porch-companies.html"><span class="mono dust">Enclosures</span><h3>Screen rooms and porches</h3><p>Built by a screen room contractor. Pages for screen rooms, patio enclosures, sunrooms and porches.</p></a>
+      <a class="srow trow reveal" href="/websites-for-masonry-and-concrete.html"><span class="mono dust">Masonry</span><h3>Masonry and concrete</h3><p>Driveways, patios, pavers, block and brick. Your finished work photographed and organized by job type.</p></a>
+      <a class="srow trow reveal" href="/websites-for-painters.html"><span class="mono dust">Painting</span><h3>Websites for painters</h3><p>Interior, exterior and cabinet work, with a quote form that asks the right questions up front.</p></a>
+      <a class="srow trow reveal" href="/contractor-websites-myrtle-beach.html"><span class="mono dust">Local</span><h3>Myrtle Beach and the Grand Strand</h3><p>Contractor websites for Myrtle Beach, Conway, Surfside and the rest of Horry County, from a contractor who works here.</p></a>
+    </div>
+    <p class="second">Different trade? We build for HVAC, plumbing, landscaping, fencing and more. Tell us what you do on the form below.</p>
   </section>
 
   <section class="chapter" id="process">
@@ -327,6 +468,27 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
       <span class="mono dust">Years in the trades · Tom Shipley</span>
       <p class="q">We know what a lead is worth.</p>
       <p>Digital Foreman was started by Tom Shipley, a South Carolina contractor with hundreds of completed projects. He builds sites the way he'd want his own: simple, quick to load and set up to get the phone ringing.</p>
+      <p class="second"><a href="/about.html">Read Tom's story →</a></p>
+    </div>
+  </section>
+
+  <!-- TODO Tom: reviews. Add real Google reviews here (name, company, trade, town) once the first clients leave them. Nothing goes here until they exist. -->
+
+  <section class="chapter faq" id="faq">
+    <div class="chead reveal">
+      <span class="mono dust">FAQ</span>
+      <div><h2>Straight answers before you sign up.</h2></div>
+    </div>
+    <div>
+      <details><summary>Why is the website free?</summary><p>We're filling 50 founding spots. The build, a $532 value, is free when you sign up for the $59/month plan. That plan covers hosting, the secure padlock, 24/7 monitoring and your changes. The monthly plan is how we get paid.</p></details>
+      <details><summary>What's the catch?</summary><p>The $59 a month is how we make money, and the price is locked for 12 months. You see your site before you pay a dime. If you don't like the preview, you owe nothing.</p></details>
+      <details><summary>Can I cancel? What happens if I do?</summary><p>No contracts. Cancel anytime. You keep your domain, since it's already in your name, and we send you your website files. The lead text alerts and form hookups we run for you stop when you cancel.</p></details>
+      <details><summary>Do I own my domain and my website?</summary><p>Yes. Your domain is registered in your name from day one. If you cancel, you keep your domain and we hand over your website files.</p></details>
+      <details><summary>What do I need to send you?</summary><p>Photos of your best jobs, your logo if you have one, the services you offer, the towns you work in and your license number if your trade has one. Text or email it. That's all we need to start.</p></details>
+      <details><summary>How fast will my site be live?</summary><p>About 7 days after we get your photos and info.</p></details>
+      <details><summary>What do the add-ons cost?</summary><p>Add-ons are optional. Facebook and Instagram ads management is $199 to set up, then $249 a month, and you pay the ad spend directly. DripJobs CRM setup is $497, with optional ongoing help at $97 a month. Ask us about missed-call text-back on a call.</p></details>
+      <details><summary>Do you need my passwords?</summary><p>No. We don't need your passwords to build or run your site. You send photos and info, and we handle the rest.</p></details>
+      <details><summary>Are you the same company as other businesses called Digital Foreman?</summary><p>No. Digital Foreman at digitalforeman.org is a Myrtle Beach, SC company started by contractor Tom Shipley. We are not affiliated with other businesses using similar names.</p></details>
     </div>
   </section>
 
@@ -334,7 +496,11 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
     <span class="mono hv">Founding spots</span>
     <h2>Claim your free website.</h2>
     <div class="bookgrid">
-      <p style="color:#33476A;max-width:44ch;margin:0">Fill this out and Tom will text you the same day to get started. The website is free to build, then $59 a month to keep it running, locked in for 12 months.</p>
+      <div>
+        <p style="color:#33476A;max-width:44ch;margin:0">Fill this out and Tom will text you the same day to get started. The website is free to build, then $59 a month to keep it running, locked in for 12 months.</p>
+        <p class="terms" style="margin-top:1.25rem;max-width:44ch">No contracts. Cancel anytime. Your domain is registered in your name from day one. If you cancel, you keep your domain and we hand over your website files.</p>
+        <p class="second">Rather talk first? <a href="/book">Book a free call</a> or call or text <a href="tel:+18432742359">(843) 274-2359</a>.</p>
+      </div>
       <form class="bform" id="quote" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="a8bd8087-d9c3-45ed-81a1-c68302d9fceb">
         <input type="hidden" name="subject" value="FREE WEBSITE claim - Digital Foreman">
@@ -358,17 +524,49 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
         <p class="mono dust" style="margin:0">Takes 30 seconds. We'll text you the same day.</p>
       </form>
     </div>
-    <div class="contact">
-      <dl><dt class="mono dust">Email</dt><dd>info@digitalforeman.org</dd></dl>
+    <div class="contact" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+      <dl><dt class="mono dust">Call or text</dt><dd><a href="tel:+18432742359">(843) 274-2359</a></dd></dl>
+      <dl><dt class="mono dust">Email</dt><dd><a href="mailto:info@digitalforeman.org">info@digitalforeman.org</a></dd></dl>
       <dl><dt class="mono dust">Based in</dt><dd>Myrtle Beach, South Carolina</dd></dl>
       <dl><dt class="mono dust">Serving</dt><dd>Contractors anywhere in the U.S.</dd></dl>
     </div>
   </section>
 </main>
 
-<footer class="wrap">
+<footer class="wrap site-foot">
+  <div class="fcols">
+    <div>
+      <p class="fbrand"><span>Digital</span> Foreman</p>
+      <p class="fline">Digital Foreman · digitalforeman.org · Myrtle Beach, SC · Built by a working contractor</p>
+      <a class="fcall" href="tel:+18432742359">(843) 274-2359</a><br>
+      <a href="mailto:info@digitalforeman.org">info@digitalforeman.org</a>
+    </div>
+    <div>
+      <span class="mono dust">Who we build for</span>
+      <ul>
+        <li><a href="/websites-for-roofers.html">Websites for roofers</a></li>
+        <li><a href="/websites-for-remodelers.html">Websites for remodelers</a></li>
+        <li><a href="/websites-for-screen-enclosure-and-porch-companies.html">Screen room and porch companies</a></li>
+        <li><a href="/websites-for-masonry-and-concrete.html">Masonry and concrete</a></li>
+        <li><a href="/websites-for-painters.html">Websites for painters</a></li>
+        <li><a href="/contractor-websites-myrtle-beach.html">Contractor websites in Myrtle Beach</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="mono dust">Company</span>
+      <ul>
+        <li><a href="/#book">Claim my free website</a></li>
+        <li><a href="/book">Book a free call</a></li>
+        <li><a href="/about.html">About Tom</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/support.html">Client support</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
   <span class="mono dust">© Digital Foreman · A service of Simply Crafted Construction LLC · Myrtle Beach, SC</span>
-  <span class="mono dust"><a href="/blog/">Blog</a> · <a href="support.html">Client support</a> · <a href="privacy.html">Privacy</a> · info@digitalforeman.org</span>
+  <p class="fnote">Digital Foreman (digitalforeman.org) is a Myrtle Beach, SC company and is not affiliated with other businesses using similar names.</p>
 </footer>
 
 <script src="https://unpkg.com/lucide@0.453.0/dist/umd/lucide.min.js"></script>
@@ -391,7 +589,7 @@ footer{border-top:1px solid var(--rule);padding-block:2rem;display:flex;justify-
       es.forEach(function(e){ if(e.isIntersecting) activeSec=e.target.id; else if(activeSec===e.target.id) activeSec=null; });
       setOn(activeSec);
     },{rootMargin:'-45% 0px -50% 0px'});
-    ['scope','pricing','process'].forEach(function(id){var s=document.getElementById(id);if(s)sio.observe(s)});
+    ['scope','pricing','trades','faq'].forEach(function(id){var s=document.getElementById(id);if(s)sio.observe(s)});
   }
   addEventListener('resize',function(){var a=seg.querySelector('a.on');if(a)setOn(a.getAttribute('data-sec'))});
 

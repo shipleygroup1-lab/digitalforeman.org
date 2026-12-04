@@ -106,13 +106,25 @@ body{padding-bottom:84px}
 .textme .consent{font-size:12px;line-height:1.45;color:var(--muted);margin:0}
 .or{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;margin:0 0 18px}
 @media (min-width:701px){.textme form{grid-template-columns:1fr 1fr 1fr}.textme .full{grid-column:1/-1}}
+/* added 12-4: brand bar, header phone, terms, footer */
+.brandbar{background:var(--navy);color:#DCEBFA;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.brandbar .in{max-width:1040px;margin:0 auto;padding:8px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 18px}
+.brandbar a{color:#fff;text-decoration:none}
+header.top .hr{display:flex;align-items:center;gap:14px}
+header.top .tel{font-weight:700;text-decoration:none;color:var(--navy);white-space:nowrap}
+@media (max-width:480px){header.top .tel{display:none}}
+.terms{margin:14px 0 0;padding:12px 14px;border-left:4px solid var(--blue);background:var(--bg);font-weight:600}
+footer p{margin:0 0 8px}
+footer a{color:var(--navy)}
 </style>
 </head>
 <body>
 
+<div class="brandbar"><div class="in"><span>Digital Foreman · digitalforeman.org · Myrtle Beach, SC · Built by a working contractor</span><a href="tel:+18432742359">Call or text (843) 274-2359</a></div></div>
+
 <header class="top">
   <a href="/" aria-label="Digital Foreman home"><img src="images/df-logo-cutout.png" alt="Digital Foreman"></a>
-  <a class="btn small" href="#book">Book a call</a>
+  <span class="hr"><a class="tel" href="tel:+18432742359">(843) 274-2359</a><a class="btn small" href="#book">Book a call</a></span>
 </header>
 
 <section class="hero">
@@ -244,8 +256,9 @@ body{padding-bottom:84px}
       <ul class="check" style="margin-top:18px">
         <li><b>Free website with a Book Now button</b> <span class="strike">$532 setup</span>, yours free when you sign up on the call</li>
         <li><b>$59/month</b> for hosting, monitoring and changes, price locked for a full year</li>
-        <li>No long-term contract</li>
       </ul>
+      <p class="terms">No contracts. Cancel anytime. Your domain is registered in your name from day one. If you cancel, you keep your domain and we hand over your website files.</p>
+      <p style="margin:14px 0 0;font-weight:700">See your site before you pay a dime. If you don't like the preview, you owe nothing.</p>
       <p style="margin-top:22px"><a class="btn big" href="#book">Book a Free Call</a></p>
     </div>
   </div>
@@ -270,7 +283,9 @@ body{padding-bottom:84px}
     <h2>Before you book</h2>
     <details><summary>What happens on the call?</summary><p>A relaxed 30-minute Zoom. I'll ask how you get leads today, show you my own contractor websites and back office, and tell you what I'd set up for you. No pressure.</p></details>
     <details><summary>Do I need to be good with computers?</summary><p>No. We build and run it for you. You keep doing the work you're good at.</p></details>
-    <details><summary>Am I locked into a contract?</summary><p>No long-term contract. Your $59/month price is locked for 12 months so it can't go up on you.</p></details>
+    <details><summary>Am I locked into a contract?</summary><p>No contracts. Cancel anytime. Your $59/month price is locked for 12 months so it can't go up on you.</p></details>
+    <details><summary>What happens if I cancel?</summary><p>You keep your domain, since it's registered in your name from day one, and we send you your website files. The lead text alerts and form hookups we run for you stop when you cancel.</p></details>
+    <details><summary>Do you need my passwords?</summary><p>No. Send your photos and info and we handle the rest. Your site is live in about 7 days after we get them.</p></details>
     <details><summary>I already have a website. Can I still do this?</summary><p>Yes. We can rebuild it so it actually books jobs, and move your domain over for you.</p></details>
     <details><summary>What do I need to get started?</summary><p>Your logo if you have one, some photos of your best jobs, and the services and towns you cover. That's it.</p></details>
     <details><summary>When can I book a call?</summary><p>Evenings, 4 to 8 PM Eastern, 7 days a week, so you can talk after work.</p></details>
@@ -281,7 +296,10 @@ body{padding-bottom:84px}
 
 
 <footer>
-  © Digital Foreman · A service of Simply Crafted Construction LLC · Myrtle Beach, SC · <a href="/privacy.html">Privacy</a>
+  <p><b>Digital Foreman</b> · digitalforeman.org · Myrtle Beach, SC · Built by a working contractor · <a href="tel:+18432742359">(843) 274-2359</a> · <a href="mailto:info@digitalforeman.org">info@digitalforeman.org</a></p>
+  <p><a href="/">Home</a> · <a href="/#book">Claim my free website</a> · <a href="/about.html">About</a> · <a href="/#faq">FAQ</a> · <a href="/privacy.html">Privacy</a></p>
+  <p>© Digital Foreman · A service of Simply Crafted Construction LLC · Myrtle Beach, SC</p>
+  <p>Digital Foreman (digitalforeman.org) is a Myrtle Beach, SC company and is not affiliated with other businesses using similar names.</p>
 </footer>
 
 <div class="sticky" id="stickyCta"><a class="btn" href="#book" style="width:100%;text-align:center">Book a Free Call</a></div>
