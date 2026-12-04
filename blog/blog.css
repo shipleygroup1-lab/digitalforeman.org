@@ -43,3 +43,19 @@ footer .wrap{max-width:1100px}
   .links a:not(.cta){display:none}
   .lede{font-size:19px}
 }
+
+/* added 12-4: brand bar, phone link, secondary CTA, footer */
+.brandbar{background:var(--bone);color:#DCEBFA;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.brandbar .wrap{max-width:1100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 18px;padding-top:8px;padding-bottom:8px}
+.brandbar a{color:#fff;text-decoration:none}
+.links a.tel{white-space:nowrap}
+.cta-box .alt{margin:16px 0 0;font-size:15px;color:#d7e3f3}
+.cta-box .alt a{color:#fff;font-weight:700}
+footer p{margin:0 0 10px}
+footer a{color:var(--bone)}
+@media (max-width:600px){
+  .links a.tel{display:inline}
+  .links{gap:12px;font-size:12px}
+  .links a.cta{padding:8px 10px}
+}
+@media (max-width:420px){.links a.tel{display:none}}
