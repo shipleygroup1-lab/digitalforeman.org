@@ -92,6 +92,11 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem
 
 .hero{padding-block:clamp(3rem,8vw,6rem) var(--chapter);border-bottom:1px solid var(--rule)}
 .meta{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}
+.hero .kick{margin:0;font:600 1rem/1.4 var(--body);color:var(--hivis)}
+.site-shot{justify-self:end;display:flex;flex-direction:column;align-items:center;gap:.9rem;text-decoration:none;color:var(--dust);font:500 .95rem/1.3 var(--body)}
+.site-shot img{display:block;width:min(270px,62vw);height:auto;border:10px solid var(--bone);border-radius:34px;box-shadow:0 24px 40px rgba(11,42,85,.22);background:#fff}
+.site-shot b{color:var(--bone)}
+@media (max-width:900px){.site-shot{justify-self:center;margin-top:1rem}}
 .hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(3.5rem,9vw,8rem);line-height:.95;letter-spacing:-.03em;margin:2rem 0}
 .ln{display:block;overflow:hidden;padding-bottom:.04em}
 .ln>span{display:inline-block}
@@ -297,15 +302,10 @@ footer.site-foot{display:block;padding-block:3rem 2.5rem}
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="meta">
-      <span class="mono hv">Built by a working contractor</span>
-      <span class="mono dust">digitalforeman.org</span>
-      <span class="mono dust">Myrtle Beach, SC</span>
-      <span class="mono dust">Serving contractors anywhere in the U.S.</span>
-    </div>
+    <p class="kick">Built by a working contractor in Myrtle Beach, SC</p>
     <h1>
       <span class="ln"><span style="--i:0">Your website.</span></span>
-      <span class="ln"><span style="--i:1" class="out">Built free.</span></span>
+      <span class="ln"><span style="--i:1">Built free.</span></span>
       <span class="ln"><span style="--i:2">$59 a month.</span></span>
     </h1>
     <div class="hgrid">
@@ -317,7 +317,10 @@ footer.site-foot{display:block;padding-block:3rem 2.5rem}
         </div>
         <p class="second">Or call or text Tom: <a href="tel:+18432742359">(843) 274-2359</a></p>
       </div>
-      <figure class="logo-panel" data-tilt role="img" aria-label="Digital Foreman logo: a hard hat drawn as a website grid with a rising arrow"></figure>
+      <a class="site-shot" href="https://simplyenclosuresmb.com/" target="_blank" rel="noopener">
+        <img src="images/example-simplyenclosures-phone.jpg" alt="The Simply Enclosures website on a phone, built by Digital Foreman" width="390" height="730">
+        <span>A real site we built: <b>simplyenclosuresmb.com</b></span>
+      </a>
     </div>
   </div>
 </header>
